@@ -34823,5 +34823,12 @@
     "author": "dogukansahil",
     "description": "View HTML files inside your vault with working links, CSS and scripts. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "dogukansahil/Borrax-HTML"
+  },
+  {
+    "id": "bible-verse-tips",
+    "name": "Bible Verse Tips",
+    "author": "Joel Wong",
+    "description": "Hover any Bible reference to preview the verse; click to read the whole chapter, with an inline translation switcher.",
+    "repo": "joelwongjy/obsidian-bible-verse-tips"
   }
 ]
